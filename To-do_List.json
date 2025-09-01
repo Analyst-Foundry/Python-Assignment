@@ -1,0 +1,34 @@
+[
+  {
+    "id": 2,
+    "task": "Hello Penny",
+    "due_date": "2025-07-21",
+    "category": "Personal",
+    "priority": "High",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "task": "Write CV",
+    "due_date": "2025-07-22",
+    "category": "Work",
+    "priority": "Low",
+    "completed": false
+  },
+  {
+    "id": 3,
+    "task": "Finish Project",
+    "due_date": "2025-07-21",
+    "category": "Work",
+    "priority": "High",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "task": "Sheldon",
+    "due_date": "2025-07-21",
+    "category": "Shopping",
+    "priority": "Medium",
+    "completed": false
+  }
+]
